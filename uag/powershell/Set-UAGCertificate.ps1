@@ -1,6 +1,6 @@
 ﻿  <#
     .DESCRIPTION
-    Sets Horizon Connection Server URL and thumbprint for the Horizon edge service on an UAG.
+    Set UAG certificates.
 
     .PARAMETER Server
     Specifies the UAG server.
@@ -40,7 +40,7 @@
     .EXAMPLE
     $credential = Get-Credential
     $pfxPassword = Read-Host -AsSecureString
-    Set-UAGCertificate -Server 'uag.fqdn' -Credential $credential -CertificateType Admin -CertificateChainFilePath 'C:\Temp\internet-certificate.crt' -PrivateKeyFilePath 'C:\Temp\internet-certificate.key'
+    Set-UAGCertificate -Server 'uag.fqdn' -Credential $credential -CertificateType Admin -CertificateChainFilePath 'C:\Temp\admin-certificate.crt' -PrivateKeyFilePath 'C:\Temp\admin-certificate.key'
 
     .OUTPUTS
     Void.
